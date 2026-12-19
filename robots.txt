@@ -1,2 +1,3 @@
 User-agent: *
 Allow: /
+Sitemap: https://officialmion.github.io/MION-Homepage/sitemap.xml
