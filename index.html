@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MION 마이온 | Music is on, Music in one.</title>
+<meta name="claude:search" content="MION(마이온) 목관·피아노 콰르텟의 공식 미니 홈페이지. 공식 채널, 단체 소개, 예정 공연과 문자 예매 문의, 지난 공연 아카이브, 단원 소개, 사진 갤러리, 섭외 문의를 한 페이지에 담았습니다. 아이보리와 블랙의 절제된 클래식 음악 단체 웹사이트, 바이오 링크 페이지.">
+<meta name="description" content="플루트·오보에·클라리넷·피아노 콰르텟 MION(마이온) 공식 웹사이트. 공연 일정, 예매 문의, 공식 채널, 섭외 문의.">
+<meta name="theme-color" content="#f7f4ee">
+<!-- 공유 미리보기(카카오톡·SNS). 배포 후 og:url / og:image 를 실제 주소 기준 절대경로로 바꿔 주세요. (배포 안내서 참고) -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="MION 마이온">
+<meta property="og:title" content="MION 마이온 | Music is on, Music in one.">
+<meta property="og:description" content="FLUTE · OBOE · CLARINET · PIANO — 목관·피아노 콰르텟 MION 공식 웹사이트">
+<meta property="og:image" content="assets/img/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon-32.png">
+<link rel="icon" type="image/png" sizes="512x512" href="assets/img/favicon-512.png">
+<link rel="apple-touch-icon" href="assets/img/favicon-180.png">
+<link rel="artifact-thumbnail" href="assets/img/og-image.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,400;6..96,700&family=Nanum+Myeongjo:wght@400;700&display=swap">
+<style>
+:root{color-scheme:light;--bg:#f7f4ee;--paper:#fffdf9;--ink:#141312;--sub:#5f5a52;--line:#d8d1c4;--soft:#ece6db;
+--serif:"Bodoni Moda","Nanum Myeongjo","Times New Roman",serif;--w:1120px}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:64px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.75 var(--serif);overflow-x:clip;-webkit-font-smoothing:antialiased;word-break:keep-all}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+button{font:inherit;color:inherit}
+b,strong,h1,h2,h3,h4{font-weight:700}
+.wrap{max-width:var(--w);margin:0 auto;padding:0 22px}
+.rv{opacity:0;transform:translateY(16px);transition:opacity 1s ease,transform 1s ease}.rv.in{opacity:1;transform:none}
+:focus-visible{outline:1px solid var(--ink);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+
+<style>
+.top{position:sticky;top:0;z-index:20;background:rgba(247,244,238,.94);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;gap:10px;height:56px}
+.top .mark{flex:none;display:flex;align-items:center;text-decoration:none}
+.top .mark img{width:30px;height:30px}
+.top nav{flex:1;display:flex;gap:2px;overflow-x:auto;scrollbar-width:none;mask-image:linear-gradient(90deg,#000 88%,transparent);-webkit-mask-image:linear-gradient(90deg,#000 88%,transparent)}
+.top nav::-webkit-scrollbar{display:none}
+.top nav a{flex:none;text-decoration:none;font-size:12.5px;letter-spacing:.08em;padding:12px 9px;color:var(--sub)}
+.top nav a:hover{color:var(--ink)}
+.icon-btn{flex:none;width:44px;height:44px;display:grid;place-items:center;border:0;background:none;cursor:pointer;border-radius:50%}
+.icon-btn svg{width:19px;height:19px}
+@media(min-width:900px){.top nav{justify-content:center;mask-image:none;-webkit-mask-image:none}.top nav a{font-size:13px;padding:12px 14px}}
+</style>
+<header class="top">
+  <div class="wrap">
+    <a class="mark" href="#main" aria-label="MION 처음으로"><img src="assets/img/symbol-mion.png" alt="" width="30" height="30"></a>
+    <nav aria-label="섹션 이동">
+      <a href="#channels">CHANNELS</a><a href="#about">ABOUT</a><a href="#concerts">CONCERTS</a><a href="#members">MEMBERS</a><a href="#gallery">GALLERY</a><a href="#contact">CONTACT</a>
+    </nav>
+    <button class="icon-btn" id="shareBtn" type="button" aria-label="웹사이트 주소 공유">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M12 3v12M7.5 7.5 12 3l4.5 4.5"/><path d="M5 12v7.5h14V12"/></svg>
+    </button>
+  </div>
+</header>
+
+<style>
+.hero{padding:44px 0 56px;text-align:center}
+.hero .logo{width:min(56vw,250px);margin:0 auto 34px}
+.hero figure{margin:0 auto;max-width:1040px}
+.hero figure img{width:100%;aspect-ratio:2576/1718;object-fit:cover;background:var(--soft)}
+.hero .slogan{margin:34px 0 10px;font-size:clamp(21px,5.4vw,34px);line-height:1.3;font-weight:400}
+.hero .inst{margin:0;font-size:clamp(11.5px,3vw,14px);letter-spacing:.24em;color:var(--sub)}
+</style>
+<main id="main">
+<section class="hero">
+  <div class="wrap">
+    <h1 style="margin:0"><img class="logo" id="logo" src="assets/img/logo-mion.png" alt="MION 마이온" width="797" height="876" fetchpriority="high"></h1>
+    <figure>
+      <img id="heroImg" src="assets/img/photo-main-1800.jpg" srcset="assets/img/photo-main-900.jpg 900w, assets/img/photo-main-1800.jpg 1800w" sizes="(max-width:1080px) 100vw, 1040px" alt="MION 단원 단체 사진" width="1800" height="1200" fetchpriority="high">
+    </figure>
+    <p class="slogan" id="slogan">Music is on, Music in one.</p>
+    <p class="inst" id="inst">FLUTE · OBOE · CLARINET · PIANO</p>
+  </div>
+</section>
+
+<style>
+.sec{padding:76px 0;border-top:1px solid var(--line)}
+.sec.paper{background:var(--paper)}
+.sh{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 14px;margin:0 0 38px}
+.sh .en{margin:0;font-size:clamp(22px,5.6vw,32px);line-height:1.15;font-weight:700;letter-spacing:.04em}
+.sh .ko{font-size:14px;font-weight:700;color:var(--sub);display:flex;align-items:center;gap:14px}
+.sh .ko::before{content:"";width:1px;height:14px;background:var(--line)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 26px;border:1px solid var(--ink);background:var(--ink);color:var(--paper);text-decoration:none;font-weight:700;font-size:15px;letter-spacing:.04em;cursor:pointer;transition:background .3s,color .3s}
+.btn:hover{background:transparent;color:var(--ink)}
+.btn.line{background:transparent;color:var(--ink)}
+.btn.line:hover{background:var(--ink);color:var(--paper)}
+.btn[aria-disabled=true]{background:transparent;color:var(--sub);border-color:var(--line);cursor:default;pointer-events:none}
+.btn svg{width:18px;height:18px;flex:none}
+</style>
+
+<style>
+.ch{display:grid;gap:12px;grid-template-columns:minmax(0,1fr)}
+.ch a{display:flex;align-items:center;gap:16px;padding:18px 20px;border:1px solid var(--line);background:var(--paper);text-decoration:none;transition:border-color .3s}
+.ch a:hover{border-color:var(--ink)}
+.ch .lg{width:40px;height:40px;flex:none}
+.ch b{display:block;font-size:17px;line-height:1.3}
+.ch span{display:block;font-size:13px;color:var(--sub)}
+.ch .go{margin-left:auto;width:18px;height:18px;flex:none;color:var(--sub)}
+@media(min-width:700px){.ch{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section class="sec" id="channels">
+  <div class="wrap">
+    <div class="sh rv"><h2 class="en">OFFICIAL CHANNELS</h2><span class="ko">공식 채널</span></div>
+    <div class="ch rv" id="channelList"></div>
+  </div>
+</section>
+
+<style>
+.about{display:grid;gap:36px;align-items:center}
+.about p.lead{margin:0;font-size:clamp(17px,4.4vw,22px);line-height:1.95}
+.about .meta{margin:28px 0 0;padding-top:20px;border-top:1px solid var(--line);font-size:14px;color:var(--sub);display:flex;flex-wrap:wrap;gap:4px 18px}
+.about button{border:0;padding:0;background:var(--soft);cursor:zoom-in}
+.about img{width:100%}
+@media(min-width:860px){.about{grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:64px}}
+</style>
+<section class="sec paper" id="about">
+  <div class="wrap">
+    <div class="sh rv"><h2 class="en">ABOUT MION</h2><span class="ko">마이온 소개</span></div>
+    <div class="about">
+      <div class="rv">
+        <p class="lead" id="aboutText"></p>
+        <p class="meta"><span id="aboutType">목관·피아노 콰르텟</span><span id="aboutInst">FLUTE · OBOE · CLARINET · PIANO</span></p>
+      </div>
+      <button class="rv" type="button" data-zoom="about:0" aria-label="사진 크게 보기"><img src="assets/img/photo-3-900.jpg" srcset="assets/img/photo-3-900.jpg 900w, assets/img/photo-3-1800.jpg 1800w" sizes="(max-width:860px) 100vw, 560px" alt="MION 단원 사진" width="900" height="600" loading="lazy"></button>
+    </div>
+  </div>
+</section>
+
+<style>
+.cc{display:grid;gap:28px;padding:38px 0;border-top:1px solid var(--line)}
+.cc:first-child{border-top:0;padding-top:0}
+.cc .pos{display:block;cursor:zoom-in;background:var(--soft);border:0;padding:0;width:100%}
+.cc .pos img{width:100%;aspect-ratio:1024/1491;object-fit:cover}
+.pend{aspect-ratio:4/3;border:1px solid var(--line);background:var(--paper);display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:24px;gap:10px}
+.pend .yr{font-size:clamp(44px,12vw,64px);line-height:1;font-weight:400}
+.pend .t{font-weight:700;font-size:18px}
+.pend .rule{width:40px;height:1px;background:var(--ink);margin:6px 0}
+.pend .s{font-size:13px;color:var(--sub);letter-spacing:.06em}
+.cc .no{font-size:14px;color:var(--sub);letter-spacing:.1em}
+.cc h3{margin:4px 0 2px;font-size:clamp(23px,6vw,30px);line-height:1.3}
+.cc .en{margin:0;font-size:16px;font-weight:700}
+.cc .sub{margin:2px 0 0;font-size:15px;color:var(--sub)}
+.cc dl{margin:22px 0 26px;display:grid;grid-template-columns:auto minmax(0,1fr);border-top:1px solid var(--line)}
+.cc dt,.cc dd{margin:0;padding:11px 0;border-bottom:1px solid var(--line);font-size:15px}
+.cc dt{color:var(--sub);padding-right:22px;font-size:13.5px;padding-top:12.5px}
+.cc .acts{display:flex;flex-direction:column;gap:8px;align-items:stretch}
+.cc .hint{font-size:12.5px;color:var(--sub);margin:4px 0 0}
+@media(min-width:760px){.pend{aspect-ratio:1024/1491}.cc{grid-template-columns:minmax(0,340px) minmax(0,1fr);gap:48px;align-items:start}.cc .acts{align-items:flex-start}.cc .btn{min-width:240px}}
+.past-h{margin:64px 0 0;padding-top:40px;border-top:1px solid var(--ink)}
+.pc{display:grid;grid-template-columns:84px minmax(0,1fr);gap:18px;padding:22px 0;border-bottom:1px solid var(--line)}
+.pc .th{width:84px;cursor:zoom-in;background:var(--soft);border:0;padding:0;align-self:start}
+.pc .th img{width:100%;aspect-ratio:1024/1491;object-fit:cover}
+.pc .blank{width:84px;aspect-ratio:1024/1491;border:1px solid var(--line);display:grid;place-items:center;font-size:20px}
+.pc h4{margin:0;font-size:17px;line-height:1.4}
+.pc p{margin:2px 0 0;font-size:14px;color:var(--sub)}
+.pc .ph{display:flex;gap:6px;margin-top:12px;overflow-x:auto}
+.pc .ph button{flex:none;width:72px;height:72px;padding:0;border:0;cursor:zoom-in;background:var(--soft)}
+.pc .ph img{width:100%;height:100%;object-fit:cover}
+.pc .vd{display:flex;flex-wrap:wrap;gap:6px 16px;margin-top:10px;font-size:14px}
+.pc .vd a{display:inline-flex;align-items:center;gap:6px;min-height:44px}
+.empty{font-size:14px;color:var(--sub);padding:22px 0;border-bottom:1px solid var(--line);margin:0}
+</style>
+<section class="sec" id="concerts">
+  <div class="wrap">
+    <div class="sh rv"><h2 class="en">UPCOMING CONCERTS</h2><span class="ko">예정 공연</span></div>
+    <div id="upcoming"></div>
+    <div class="past-h">
+      <div class="sh rv" style="margin-bottom:12px"><h2 class="en">PAST CONCERTS</h2><span class="ko">지난 공연</span></div>
+      <div id="past"></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.mem{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border-top:1px solid var(--line)}
+.mem article{padding:30px 6px 28px;text-align:center;border-bottom:1px solid var(--line)}
+.mem article:nth-child(odd){border-right:1px solid var(--line)}
+.mem .phb{display:block;width:min(100%,180px);margin:0 auto 18px;border:0;padding:0;background:var(--soft);cursor:zoom-in}
+.mem .phb img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.mem .in{margin:0;font-size:13px;letter-spacing:.2em;font-weight:400;color:var(--sub)}
+.mem .nm{margin:8px 0 0;font-size:21px;font-weight:700;letter-spacing:.06em}
+.mem details{margin:14px auto 0;max-width:30em;text-align:left;font-size:14px;padding:0 10px}
+.mem summary{cursor:pointer;text-align:center;color:var(--sub);font-size:13px;list-style:none;padding:10px}
+.mem summary::-webkit-details-marker{display:none}
+.mem details p{white-space:pre-line;margin:8px 0 0}
+@media(min-width:860px){.mem{grid-template-columns:repeat(4,minmax(0,1fr))}.mem article{border-right:1px solid var(--line)}.mem article:last-child{border-right:0}}
+</style>
+<section class="sec paper" id="members">
+  <div class="wrap">
+    <div class="sh rv"><h2 class="en">MEMBERS</h2><span class="ko">단원 소개</span></div>
+    <div class="mem rv" id="memberList"></div>
+  </div>
+</section>
+
+<style>
+.track{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding-bottom:2px}
+.track::-webkit-scrollbar{display:none}
+.track button{flex:0 0 86%;scroll-snap-align:start;border:0;padding:0;background:var(--soft);cursor:zoom-in}
+.track img{width:100%;aspect-ratio:2576/1718;object-fit:cover}
+.gctl{display:flex;align-items:center;justify-content:space-between;margin-top:18px}
+.gctl .n{font-size:14px;color:var(--sub);letter-spacing:.1em}
+.gctl .arr{display:flex;gap:6px}
+.arrb{width:46px;height:46px;border:1px solid var(--line);background:transparent;cursor:pointer;display:grid;place-items:center}
+.arrb:hover{border-color:var(--ink)}
+.arrb svg{width:18px;height:18px}
+@media(min-width:760px){.track button{flex-basis:62%}}
+.vlist{margin-top:30px}
+.vlist a{display:flex;align-items:center;gap:12px;min-height:52px;border-bottom:1px solid var(--line);text-decoration:none;font-size:15px}
+</style>
+<section class="sec" id="gallery">
+  <div class="wrap">
+    <div class="sh rv"><h2 class="en">GALLERY</h2><span class="ko">갤러리</span></div>
+    <div class="rv">
+      <div class="track" id="track"></div>
+      <div class="gctl"><span class="n" id="gnum"></span>
+        <div class="arr">
+          <button class="arrb" id="gprev" type="button" aria-label="이전 사진"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M15 5 8 12l7 7"/></svg></button>
+          <button class="arrb" id="gnext" type="button" aria-label="다음 사진"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><path d="m9 5 7 7-7 7"/></svg></button>
+        </div>
+      </div>
+      <div class="vlist" id="videoList"></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.ct{display:grid;gap:40px}
+.ct ul{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.ct li{padding:14px 0;border-bottom:1px solid var(--line);font-size:16px}
+.ct .note{margin:20px 0 0;font-size:15px;color:var(--sub)}
+.ct .acts{display:grid;gap:10px;grid-template-columns:minmax(0,1fr)}
+.mail{display:flex;align-items:center;gap:10px;margin-top:14px;padding-top:14px;border-top:1px solid var(--line)}
+.mail span{font-size:15px;overflow-wrap:anywhere;flex:1}
+.copy{flex:none;min-height:44px;padding:0 14px;border:1px solid var(--line);background:transparent;cursor:pointer;font-size:13px;font-weight:700}
+.copy:hover{border-color:var(--ink)}
+.mhint{margin:12px 0 0;font-size:13px;color:var(--sub);line-height:1.7}
+.mhint a{color:var(--ink);text-underline-offset:3px;padding:6px 0}
+@media(min-width:860px){.ct{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:64px}.ct .acts{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section class="sec paper" id="contact">
+  <div class="wrap">
+    <div class="sh rv"><h2 class="en">CONTACT</h2><span class="ko">공연 섭외 및 문의</span></div>
+    <div class="ct">
+      <div class="rv"><ul id="topics"></ul><p class="note" id="contactNote"></p></div>
+      <div class="rv">
+        <div class="acts">
+          <a class="btn" id="dmBtn" href="#contact" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.1"/><circle cx="17.3" cy="6.7" r="1.1" fill="currentColor" stroke="none"/></svg>Instagram DM</a>
+          <a class="btn line" id="mailBtn" href="#contact">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="3" y="5.5" width="18" height="13"/><path d="m3.5 6 8.5 7 8.5-7"/></svg>E-mail</a>
+        </div>
+        <div class="mail"><span id="mailText"></span><button class="copy" id="copyMail" type="button">주소 복사</button></div>
+        <p class="mhint">메일 앱이 열리지 않으면 <a id="gmailLink" href="#contact" target="_blank" rel="noopener">Gmail 웹에서 쓰기</a>를 누르거나 주소를 복사해 보내 주세요.</p>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<style>
+footer{padding:64px 0 52px;text-align:center;border-top:1px solid var(--line)}
+footer img{width:76px;height:76px;margin:0 auto 18px}
+footer p{margin:0;font-size:15px}
+footer small{display:block;margin-top:14px;font-size:12px;color:var(--sub);letter-spacing:.04em}
+</style>
+<footer>
+  <img src="assets/img/symbol-mion.png" alt="MION 심볼" width="76" height="76" loading="lazy">
+  <p id="fslogan">Music is on, Music in one.</p>
+  <small>&copy; <span id="year">2026</span> MION. All rights reserved.</small>
+</footer>
+
+<style>
+.lb{position:fixed;inset:0;z-index:50;background:rgba(20,19,18,.96);display:none;flex-direction:column}
+.lb.open{display:flex}
+.lb .bar{display:flex;align-items:center;justify-content:space-between;padding:8px 10px;color:#f7f4ee}
+.lb .bar span{font-size:14px;letter-spacing:.1em;padding-left:10px}
+.lb .icon-btn{color:#f7f4ee}
+.lb .lt{flex:1;display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
+.lb .lt::-webkit-scrollbar{display:none}
+.lb .sl{flex:0 0 100%;scroll-snap-align:center;display:grid;place-items:center;padding:8px 12px 28px}
+.lb .sl img{max-width:100%;max-height:calc(100dvh - 110px);width:auto;height:auto;object-fit:contain}
+.lb .nav{position:absolute;top:50%;transform:translateY(-50%);color:#f7f4ee;border:0;background:none;width:52px;height:52px;cursor:pointer;display:none}
+.lb .nav svg{width:26px;height:26px}
+@media(hover:hover){.lb.multi .nav{display:grid;place-items:center}}
+.lb .p{left:6px}.lb .n{right:6px}
+.toast{position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);background:var(--ink);color:var(--paper);padding:12px 20px;font-size:14px;opacity:0;pointer-events:none;transition:.35s;z-index:60;max-width:calc(100% - 40px);text-align:center}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+</style>
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="이미지 크게 보기">
+  <div class="bar"><span id="lbn"></span><button class="icon-btn" id="lbx" type="button" aria-label="닫기"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M5 5l14 14M19 5 5 19"/></svg></button></div>
+  <div class="lt" id="lbt"></div>
+  <button class="nav p" id="lbp" type="button" aria-label="이전"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M15 5 8 12l7 7"/></svg></button>
+  <button class="nav n" id="lbnx" type="button" aria-label="다음"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><path d="m9 5 7 7-7 7"/></svg></button>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const ICON={
+ instagram:'<svg class="lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.1"/><circle cx="17.3" cy="6.7" r="1.1" fill="currentColor" stroke="none"/></svg>',
+ youtube:'<svg class="lg" viewBox="0 0 24 24"><path fill="currentColor" d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12a31 31 0 0 0 .5 4.8 3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8Z"/><path fill="#fffdf9" d="M9.7 15.2V8.8l5.6 3.2z"/></svg>',
+ go:'<svg class="go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M7 17 17 7M9 7h8v8"/></svg>',
+ msg:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M4 5h16v11H9l-5 4z"/></svg>',
+ ticket:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M3 7h18v3a2 2 0 0 0 0 4v3H3v-3a2 2 0 0 0 0-4z"/></svg>',
+ play:'<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.3"><circle cx="12" cy="12" r="9"/><path d="M10 8.5v7l5.5-3.5z" fill="currentColor"/></svg>'
+};
+let C=null;
+
+/* 한국 시간(KST) 기준 날짜 처리 */
+const todayKST=()=>new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Seoul'}).format(new Date());
+const toDate=s=>new Date(String(s).slice(0,16)+':00+09:00');
+function fmtKo(s){
+  const d=toDate(s);if(isNaN(d))return esc(s);
+  const p=Object.fromEntries(new Intl.DateTimeFormat('ko-KR',{timeZone:'Asia/Seoul',year:'numeric',month:'numeric',day:'numeric',weekday:'long',hour:'numeric',minute:'2-digit',hour12:true}).formatToParts(d).map(x=>[x.type,x.value]));
+  const mm=p.minute&&p.minute!=='00'?` ${+p.minute}분`:'';
+  return `${p.year}년 ${p.month}월 ${p.day}일 ${p.weekday} ${p.dayPeriod} ${p.hour}시${mm}`;
+}
+const isPast=c=>String(c.datetime).slice(0,10)<todayKST();
+
+/* 문자 예매 링크 (iOS: &body= / Android: ?body=) */
+const isIOS=/iPad|iPhone|iPod/.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);
+const isMobile=isIOS||/Android|Mobile/i.test(navigator.userAgent);
+function smsHref(title){
+  const num=String(C.booking.smsNumber||'').replace(/[^\d+]/g,'');
+  const body=String(C.booking.smsTemplate||'').replace('{concert}',title);
+  return `sms:${num}${isIOS?'&':'?'}body=${encodeURIComponent(body)}`;
+}
+function bookingHtml(c){
+  const m=c.booking||'soon';
+  if(m==='sms'&&C.booking.smsNumber)return `<a class="btn" href="${esc(smsHref(c.title))}">${ICON.msg}예매 문의</a>${isMobile?'':'<p class="hint">휴대폰에서 누르면 공연명이 입력된 문자 작성 화면이 열립니다.</p>'}`;
+  if(m==='link'&&c.bookingUrl)return `<a class="btn" href="${esc(c.bookingUrl)}" target="_blank" rel="noopener">${ICON.ticket}티켓 예매</a>`;
+  if(m==='closed')return `<span class="btn" aria-disabled="true">예매 마감</span>`;
+  return `<span class="btn" aria-disabled="true">예매 예정</span>`;
+}
+
+/* 확대 보기 */
+let lbItems=[],lbIdx=0;const Z={};
+function openLb(items,i){
+  lbItems=items;lbIdx=i;
+  $('lbt').innerHTML=items.map(it=>`<div class="sl"><img src="${esc(it.src)}" alt="${esc(it.alt||'')}" decoding="async"></div>`).join('');
+  $('lb').classList.toggle('multi',items.length>1);
+  $('lb').classList.add('open');document.body.style.overflow='hidden';
+  requestAnimationFrame(()=>{$('lbt').scrollLeft=$('lbt').clientWidth*i;updLb()});
+  $('lbx').focus();
+}
+function closeLb(){$('lb').classList.remove('open');document.body.style.overflow='';$('lbt').innerHTML=''}
+function updLb(){const w=$('lbt').clientWidth||1;lbIdx=Math.round($('lbt').scrollLeft/w);$('lbn').textContent=lbItems.length>1?`${lbIdx+1} / ${lbItems.length}`:''}
+const lbGo=d=>{const n=Math.max(0,Math.min(lbItems.length-1,lbIdx+d));$('lbt').scrollTo({left:$('lbt').clientWidth*n,behavior:'smooth'})};
+document.addEventListener('click',e=>{const z=e.target.closest('[data-zoom]');if(!z)return;const [k,i]=z.dataset.zoom.split(':');if(Z[k])openLb(Z[k],+i)});
+Z.about=[{src:'assets/img/photo-3-1800.jpg',alt:'MION 단원 사진'}];
+
+function render(){
+  const s=C.site;
+  $('slogan').textContent=s.slogan;$('fslogan').textContent=s.slogan;
+  $('inst').textContent=s.instrumentation;$('aboutInst').textContent=s.instrumentation;$('aboutType').textContent=s.ensembleType;
+  $('aboutText').innerHTML=esc(s.about).replace(/\n/g,'<br>');
+
+  /* 공식 채널 */
+  const ch=[];
+  if(C.channels.instagram)ch.push(['instagram','Instagram','@official_mion',C.channels.instagram]);
+  if(C.channels.youtube)ch.push(['youtube','YouTube','@official_mion',C.channels.youtube]);
+  $('channelList').innerHTML=ch.map(([k,n,h,u])=>`<a href="${esc(u)}" target="_blank" rel="noopener">${ICON[k]}<div><b>${n}</b><span>${h}</span></div>${ICON.go}</a>`).join('');
+
+  /* 공연: 오늘(KST)이 공연일을 지나면 자동으로 지난 공연으로 이동 */
+  const all=(C.concerts||[]).filter(c=>c&&c.title&&c.datetime);
+  const up=all.filter(c=>!isPast(c)).sort((a,b)=>a.datetime<b.datetime?-1:1);
+  const past=all.filter(isPast).sort((a,b)=>a.datetime<b.datetime?1:-1);
+  $('upcoming').innerHTML=up.length?up.map((c,i)=>{
+    let pos;
+    if(c.poster){Z['up'+i]=[{src:c.poster,alt:c.title+' 포스터'}];
+      pos=`<button class="pos" type="button" data-zoom="up${i}:0" aria-label="${esc(c.title)} 포스터 크게 보기"><img src="${esc(c.posterThumb||c.poster)}" alt="${esc(c.title)} 포스터" loading="lazy" width="600" height="874"></button>`}
+    else pos=`<div class="pend"><span class="yr">${esc(String(c.datetime).slice(0,4))}</span><span class="rule"></span><span class="t">${esc(c.title)}</span><span class="s">POSTER — 추후 공개</span></div>`;
+    const rows=[['일시',fmtKo(c.datetime)],['장소',esc(c.venue)],['주최',esc(c.host)],['주관',esc(c.organizer)],['티켓',esc(c.price||(c.booking==='soon'?'추후 공개':''))],['관람',esc(c.age)]].filter(r=>r[1]);
+    return `<article class="cc rv"><div>${pos}</div><div>
+      <span class="no">${String(i+1).padStart(2,'0')}</span>
+      <h3>${esc(c.title)}</h3>${c.titleEn?`<p class="en">${esc(c.titleEn)}</p>`:''}${c.subtitle?`<p class="sub">${esc(c.subtitle)}</p>`:''}
+      <dl>${rows.map(r=>`<dt>${r[0]}</dt><dd>${r[1]}</dd>`).join('')}</dl>
+      <div class="acts">${bookingHtml(c)}</div></div></article>`}).join(''):'<p class="empty">새로운 공연 소식을 준비하고 있습니다.</p>';
+
+  $('past').innerHTML=past.length?past.map((c,i)=>{
+    const k='past'+i,photos=(c.photos||[]).filter(Boolean);
+    Z[k]=[...(c.poster?[{src:c.poster,alt:c.title+' 포스터'}]:[]),...photos.map(p=>({src:p,alt:c.title+' 공연 사진'}))];
+    const off=c.poster?1:0;
+    const th=c.poster?`<button class="th" type="button" data-zoom="${k}:0" aria-label="포스터 크게 보기"><img src="${esc(c.posterThumb||c.poster)}" alt="${esc(c.title)} 포스터" loading="lazy"></button>`:`<div class="blank">${esc(String(c.datetime).slice(2,4))}</div>`;
+    const ph=photos.length?`<div class="ph">${photos.map((p,j)=>`<button type="button" data-zoom="${k}:${j+off}" aria-label="공연 사진 크게 보기"><img src="${esc(p)}" alt="" loading="lazy"></button>`).join('')}</div>`:'';
+    const vids=(c.videos||[]).filter(v=>v&&(v.url||typeof v==='string'));
+    const vd=vids.length?`<div class="vd">${vids.map((v,j)=>`<a href="${esc(v.url||v)}" target="_blank" rel="noopener">${ICON.play}${esc(v.title||'공연 영상 '+(j+1))}</a>`).join('')}</div>`:'';
+    return `<article class="pc">${th}<div><h4>${esc(c.title)}</h4><p>${fmtKo(c.datetime)}</p><p>${esc(c.venue)}</p>${ph}${vd}</div></article>`}).join(''):'<p class="empty">지난 공연 기록이 이곳에 차곡차곡 쌓일 예정입니다.</p>';
+
+  /* 단원 */
+  Z.mem=[];
+  $('memberList').innerHTML=(C.members||[]).map(m=>{
+    let img='';if(m.photo){const k=Z.mem.push({src:m.photo,alt:m.name})-1;img=`<button class="phb" type="button" data-zoom="mem:${k}" aria-label="${esc(m.name)} 사진 크게 보기"><img src="${esc(m.photo)}" alt="${esc(m.name)}" loading="lazy"></button>`}
+    return `<article>${img}<p class="in">${esc(m.instrument)}</p><p class="nm">${esc(m.name)}</p>${m.bio?`<details><summary>프로필 보기</summary><p>${esc(m.bio)}</p></details>`:''}</article>`}).join('');
+
+  /* 갤러리 */
+  const g=(C.gallery||[]).filter(x=>x&&x.image);
+  Z.gal=g.map(x=>({src:x.image,alt:x.caption||'MION'}));
+  $('track').innerHTML=g.map((x,i)=>`<button type="button" data-zoom="gal:${i}" aria-label="사진 ${i+1} 크게 보기"><img src="${esc(x.thumb||x.image)}" alt="${esc(x.caption||'MION 사진')}" loading="lazy" decoding="async"></button>`).join('');
+  $('gnum').textContent=g.length?`1 / ${g.length}`:'';
+  const vids=(C.videos||[]).filter(v=>v&&v.url);
+  $('videoList').innerHTML=vids.map(v=>`<a href="${esc(v.url)}" target="_blank" rel="noopener">${ICON.play}${esc(v.title||'영상 보기')}</a>`).join('');
+
+  /* 문의 */
+  const ct=C.contact||{};
+  $('topics').innerHTML=(ct.topics||[]).map(t=>`<li>${esc(t)}</li>`).join('');
+  $('contactNote').textContent=ct.note||'';
+  $('dmBtn').href=ct.instagramDm||C.channels.instagram;
+  $('mailBtn').href='mailto:'+ct.email+'?subject='+encodeURIComponent('[MION] 문의');$('mailText').textContent=ct.email||'';
+  $('gmailLink').href='https://mail.google.com/mail/?view=cm&fs=1&to='+encodeURIComponent(ct.email||'')+'&su='+encodeURIComponent('[MION] 문의');
+
+  observe();
+}
+
+/* 스크롤 애니메이션 */
+const io='IntersectionObserver' in window?new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{rootMargin:'0px 0px -6% 0px'}):null;
+function observe(){document.querySelectorAll('.rv:not(.in)').forEach(el=>io?io.observe(el):el.classList.add('in'))}
+
+/* 갤러리 이동 */
+const tr=$('track');
+const gStep=d=>{const b=tr.children[0];if(b)tr.scrollBy({left:d*(b.offsetWidth+14),behavior:'smooth'})};
+$('gprev').onclick=()=>gStep(-1);$('gnext').onclick=()=>gStep(1);
+tr.addEventListener('scroll',()=>{const b=tr.children[0];if(!b)return;const n=tr.children.length,i=tr.scrollLeft+tr.clientWidth>=tr.scrollWidth-4?n-1:Math.round(tr.scrollLeft/(b.offsetWidth+14));$('gnum').textContent=`${i+1} / ${n}`},{passive:true});
+
+$('lbx').onclick=closeLb;$('lbp').onclick=()=>lbGo(-1);$('lbnx').onclick=()=>lbGo(1);
+$('lbt').addEventListener('scroll',updLb,{passive:true});
+$('lbt').addEventListener('click',e=>{if(e.target.classList.contains('sl'))closeLb()});
+addEventListener('keydown',e=>{
+  if($('lb').classList.contains('open')){if(e.key==='Escape')closeLb();else if(e.key==='ArrowLeft')lbGo(-1);else if(e.key==='ArrowRight')lbGo(1);return}
+  if(document.activeElement&&tr.contains(document.activeElement)){if(e.key==='ArrowLeft')gStep(-1);if(e.key==='ArrowRight')gStep(1)}
+});
+
+/* 안내 메시지 / 복사 / 공유 */
+let tt;function toast(m){const t=$('toast');t.textContent=m;t.classList.add('on');clearTimeout(tt);tt=setTimeout(()=>t.classList.remove('on'),2200)}
+async function copy(text){
+  try{await navigator.clipboard.writeText(text);return true}catch(_){
+    try{const a=document.createElement('textarea');a.value=text;a.setAttribute('readonly','');a.style.cssText='position:fixed;opacity:0';document.body.appendChild(a);a.select();const ok=document.execCommand('copy');a.remove();return ok}catch(__){return false}}
+}
+/* E-mail 버튼: 메일 앱을 여는 동시에 주소도 복사 (메일 앱이 없는 기기 대비) */
+$('mailBtn').addEventListener('click',async()=>{const m=$('mailText').textContent;if(m&&await copy(m))toast('메일 앱이 열리지 않으면 복사된 주소로 보내 주세요.')});
+$('copyMail').onclick=async()=>{const m=$('mailText').textContent;if(m)toast(await copy(m)?'이메일 주소가 복사되었습니다.':'복사하지 못했습니다. 주소를 길게 눌러 복사해 주세요.')};
+$('shareBtn').onclick=async()=>{
+  const url=(C&&C.site.siteUrl)||location.href.split('#')[0];
+  if(navigator.share){try{await navigator.share({title:'MION 마이온',text:'Music is on, Music in one.',url});return}catch(e){if(e.name==='AbortError')return}}
+  toast(await copy(url)?'웹사이트 주소가 복사되었습니다.':'주소를 복사하지 못했습니다.');
+};
+
+/* 저작권 연도 자동 변경 */
+$('year').textContent=new Intl.DateTimeFormat('en',{timeZone:'Asia/Seoul',year:'numeric'}).format(new Date());
+
+/* 콘텐츠(content.json) 불러오기 */
+fetch('content.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw r.status;return r.json()}).then(d=>{
+  C=d;render();
+  let day=todayKST();setInterval(()=>{if(todayKST()!==day){day=todayKST();render()}},60000);
+}).catch(()=>{$('upcoming').innerHTML='<p class="empty">공연 정보를 불러오지 못했습니다. 잠시 후 새로고침해 주세요.</p>';observe()});
+observe();
+}
+</script>
+</body>
+</html>
