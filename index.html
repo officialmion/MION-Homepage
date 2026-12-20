@@ -196,10 +196,23 @@ b,strong,h1,h2,h3,h4{font-weight:700}
 .mem .phb img{width:100%;aspect-ratio:4/5;object-fit:cover}
 .mem .in{margin:0;font-size:13px;letter-spacing:.2em;font-weight:400;color:var(--sub)}
 .mem .nm{margin:8px 0 0;font-size:21px;font-weight:700;letter-spacing:.06em}
-.mem details{margin:14px auto 0;max-width:30em;text-align:left;font-size:14px;padding:0 10px}
-.mem summary{cursor:pointer;text-align:center;color:var(--sub);font-size:13px;list-style:none;padding:10px}
-.mem summary::-webkit-details-marker{display:none}
-.mem details p{white-space:pre-line;margin:8px 0 0}
+.mem .nmb{border:0;background:none;padding:6px 10px;margin:2px auto 0;cursor:pointer;display:inline-flex;flex-direction:column;align-items:center;gap:6px;min-height:44px}
+.mem .nmb .nm{margin:0}
+.mem .nmb .more{font-size:12px;color:var(--sub);letter-spacing:.08em;border-bottom:1px solid var(--line);padding-bottom:2px;transition:color .3s,border-color .3s}
+.mem .nmb:hover .more{color:var(--ink);border-color:var(--ink)}
+.bio{position:fixed;inset:0;z-index:45;background:rgba(20,19,18,.55);display:none;align-items:flex-end;justify-content:center}
+.bio.open{display:flex}
+.bio .pn{background:var(--paper);width:100%;max-width:560px;max-height:88dvh;overflow-y:auto;padding:22px 26px 40px;position:relative;animation:up .45s ease}
+@keyframes up{from{transform:translateY(24px);opacity:0}to{transform:none;opacity:1}}
+.bio .x{position:absolute;top:10px;right:10px}
+.bio .in{margin:14px 0 0;font-size:13px;letter-spacing:.2em;color:var(--sub)}
+.bio h3{margin:6px 0 22px;font-size:26px;letter-spacing:.06em;padding-bottom:20px;border-bottom:1px solid var(--line)}
+.bio ul{list-style:none;margin:0;padding:0}
+.bio li{font-size:15px;line-height:1.7;padding:9px 0 9px 16px;position:relative}
+.bio li::before{content:"";position:absolute;left:0;top:20px;width:6px;height:1px;background:var(--ink)}
+.bio li.now{margin-top:10px;padding-top:16px;border-top:1px solid var(--line);font-weight:700}
+.bio li.now::before{top:27px}
+@media(min-width:700px){.bio{align-items:center}.bio .pn{padding:30px 40px 44px}}
 @media(min-width:860px){.mem{grid-template-columns:repeat(4,minmax(0,1fr))}.mem article{border-right:1px solid var(--line)}.mem article:last-child{border-right:0}}
 </style>
 <section class="sec paper" id="members">
@@ -303,6 +316,10 @@ footer small{display:block;margin-top:14px;font-size:12px;color:var(--sub);lette
 .toast{position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);background:var(--ink);color:var(--paper);padding:12px 20px;font-size:14px;opacity:0;pointer-events:none;transition:.35s;z-index:60;max-width:calc(100% - 40px);text-align:center}
 .toast.on{opacity:1;transform:translate(-50%,0)}
 </style>
+<div class="bio" id="bio" role="dialog" aria-modal="true" aria-labelledby="bioName">
+  <div class="pn"><button class="icon-btn x" id="biox" type="button" aria-label="닫기"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M5 5l14 14M19 5 5 19"/></svg></button>
+  <p class="in" id="bioInst"></p><h3 id="bioName"></h3><ul id="bioList"></ul></div>
+</div>
 <div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="이미지 크게 보기">
   <div class="bar"><span id="lbn"></span><button class="icon-btn" id="lbx" type="button" aria-label="닫기"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M5 5l14 14M19 5 5 19"/></svg></button></div>
   <div class="lt" id="lbt"></div>
@@ -408,9 +425,9 @@ function render(){
 
   /* 단원 */
   Z.mem=[];
-  $('memberList').innerHTML=(C.members||[]).map(m=>{
+  $('memberList').innerHTML=(C.members||[]).map((m,i)=>{
     let img='';if(m.photo){const k=Z.mem.push({src:m.photo,alt:m.name})-1;img=`<button class="phb" type="button" data-zoom="mem:${k}" aria-label="${esc(m.name)} 사진 크게 보기"><img src="${esc(m.photo)}" alt="${esc(m.name)}" loading="lazy"></button>`}
-    return `<article>${img}<p class="in">${esc(m.instrument)}</p><p class="nm">${esc(m.name)}</p>${m.bio?`<details><summary>프로필 보기</summary><p>${esc(m.bio)}</p></details>`:''}</article>`}).join('');
+    return `<article>${img}<p class="in">${esc(m.instrument)}</p>${m.bio?`<button class="nmb" type="button" data-bio="${i}" aria-haspopup="dialog"><span class="nm">${esc(m.name)}</span><span class="more">PROFILE</span></button>`:`<p class="nm">${esc(m.name)}</p>`}</article>`}).join('');
 
   /* 갤러리 */
   const g=(C.gallery||[]).filter(x=>x&&x.image);
@@ -430,6 +447,17 @@ function render(){
 
   observe();
 }
+
+/* 단원 약력 창: 이름을 누르면 열림. 약력은 한 줄에 한 항목, '현)'으로 시작하는 줄은 현재 활동으로 강조 */
+let bioFrom=null;
+function openBio(i){const m=(C.members||[])[i];if(!m||!m.bio)return;bioFrom=document.activeElement;
+  $('bioInst').textContent=m.instrument||'';$('bioName').textContent=m.name||'';
+  $('bioList').innerHTML=String(m.bio).split(/\n+/).map(l=>l.trim()).filter(Boolean).map(l=>`<li${/^현\s*\)/.test(l)?' class="now"':''}>${esc(l)}</li>`).join('');
+  $('bio').classList.add('open');document.body.style.overflow='hidden';$('bio').querySelector('.pn').scrollTop=0;$('biox').focus()}
+function closeBio(){$('bio').classList.remove('open');document.body.style.overflow='';bioFrom&&bioFrom.focus()}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-bio]');if(b)openBio(+b.dataset.bio)});
+$('biox').onclick=closeBio;$('bio').addEventListener('click',e=>{if(e.target.id==='bio')closeBio()});
+addEventListener('keydown',e=>{if(e.key==='Escape'&&$('bio').classList.contains('open'))closeBio()});
 
 /* 스크롤 애니메이션 */
 const io='IntersectionObserver' in window?new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{rootMargin:'0px 0px -6% 0px'}):null;
